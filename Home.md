@@ -16,6 +16,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 ### Accessibility
 #### Super Drag (My Version) (Call it: FunctionalizedDrag ???)
 * Need a more creative/descriptive name.
+* The panel should work like in MS Office 2007/2010 as you move further away the panel fades out, but closer to it its very visible.
 * I like it, but the drop area for "open in current tab" is very redundant. I would just click if i want to open in current tab. But thought just came to me, what if its a link that usually opens in new window or new tab, then this would be handy, maybe you can detect if its a link that will open in new tab or new window, and if so then replace the "open in new tab" button with "open in current tab". This would be very much smarter!
 * Should detect if dragging object is display block, in block elements cannot highlight text well, so should offer a droppable area which copies the text to clipboard.
   * also a droppable which allows you to you to make selection on the droppable
