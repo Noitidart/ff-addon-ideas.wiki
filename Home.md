@@ -12,3 +12,12 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### Scratchpad - more useful
  - so like recent files more easily accessed
  - i dont really use the log buttons so much, can hide that, i use filter, should put that at very left, as if on very right it gets cut off as i like to shrink the browser console a lot
+
+### Accessibility
+#### Super Drag (My Version)
+* Need a more creative/descriptive name.
+* I like it, but the drop area for "open in current tab" is very redundant. I would just click if i want to open in current tab. But thought just came to me, what if its a link that usually opens in new window or new tab, then this would be handy, maybe you can detect if its a link that will open in new tab or new window, and if so then replace the "open in new tab" button with "open in current tab". This would be very much smarter!
+
+* We also need a droppable area which will copy the text from the link. Links are not able to be text selected so easily, so can you please make a droppable area to copy all text to clipboard.
+
+*Once these functions are there I will DEFINITELY be a user of this addon! The design/look is very pretty. Right now the only feature I use is the drag to search in not currently selected search engine.
