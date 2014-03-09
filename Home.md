@@ -17,6 +17,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### Super Drag (My Version)
 * Need a more creative/descriptive name.
 * I like it, but the drop area for "open in current tab" is very redundant. I would just click if i want to open in current tab. But thought just came to me, what if its a link that usually opens in new window or new tab, then this would be handy, maybe you can detect if its a link that will open in new tab or new window, and if so then replace the "open in new tab" button with "open in current tab". This would be very much smarter!
+* Should detect if dragging object is display block, in block elements cannot highlight text well, so should offer a droppable area which copies the text to clipboard.
 
 * We also need a droppable area which will copy the text from the link. Links are not able to be text selected so easily, so can you please make a droppable area to copy all text to clipboard.
 
