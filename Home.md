@@ -27,3 +27,6 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Detect if downloadable, if it is then show common download folders
 * On image drag if they drag to save image, then change menu to common folders saved to, or droppable which lets them browse
 * Options should be a beutiful html5 panel
+
+### Pagination Shortcut Key
+* Like VimFx but adaptive. Instead of using keywords and arrows and stuff, if document is in right to left order then find the next/prev buttons and the one on the right is previous and one on left is next. If document is left to right then button on right is next and button on left is previous.
