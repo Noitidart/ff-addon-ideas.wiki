@@ -34,3 +34,6 @@ Contained here are ideas for Firefox addons that I hope to make.
 ### Double click to select
 * If double click between quotes it should select between it
 * If double click a text link it should select the text link
+
+### Password history
+* Whenver click that popup to update password, it should keep history of it and show it when we click to show passwords, it should show history
