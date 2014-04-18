@@ -37,3 +37,6 @@ Contained here are ideas for Firefox addons that I hope to make.
 
 ### Password history
 * Whenver click that popup to update password, it should keep history of it and show it when we click to show passwords, it should show history
+
+### Profile Password
+* Should have option to lock profile with master password, meaning on startup it prompts for master password, and if cannot get it right it will not startup
