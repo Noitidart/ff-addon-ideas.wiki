@@ -1,0 +1,7 @@
+- [ ] right click a tab and click go to tab that opened it, then i can go back and forward in that tab
+- [ ] for scratchpad, crop recent menu item at right, and put in tooltip with full path
+- [ ] per tab offline mode
+- [ ] search history new abilty: search text in pages
+- [ ] a chromeless window should be able to merged to a window with tabs
+- [x] github - fork own gist
+- [ ] soundcloud repeater (http://www.sanjoydeb.com/) (https://soundcloud.com/sanjoy/ablautaa) (use these sites as guide) (call it SoundStorm) (on page load look for the play buttons and observe it, whenever it changes to a play button again click it, in future add counter)
