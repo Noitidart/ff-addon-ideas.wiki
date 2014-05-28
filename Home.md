@@ -40,3 +40,6 @@ Contained here are ideas for Firefox addons that I hope to make.
 
 ### Profile Password
 * Should have option to lock profile with master password, meaning on startup it prompts for master password, and if cannot get it right it will not startup
+
+### gMail Reply to All Forgetter
+* If email received and person before forgot to do reply to all, have restore all those feature
