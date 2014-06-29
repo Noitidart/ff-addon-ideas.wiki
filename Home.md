@@ -1,5 +1,9 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+### Other
+#### Font Identifier
+- Highlight text and option to "identify font face"
+
 ### Developer Tools
 #### Scratchpad - Jump to message
  - In error console when I use console.log or console.info or even Cu.reportError it logs it but i need to often see the messages around this logged message. If I filter then I just can see those messages and not around it. So create and addon that like jumps to a message containing a certain text
