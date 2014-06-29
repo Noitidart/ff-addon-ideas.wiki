@@ -4,6 +4,13 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### Font Identifier
 - Highlight text and option to "identify font face"
 
+#### Speech to text
+* Works for all input fields
+* Use google api, options for other api's
+
+#### Google Voice
+* google voice alternative, they have this extension from chrome but not for ff
+
 #### Screenshot Tool
 * Allow keypress to take shot
 * Allow countdown to take shot (THIS IS IMPORTANT, it allows interaction and then when mouse is hovering or alt+tab menu is showing or something that shows after interaction THEN it will take the shot) (show countdown)
