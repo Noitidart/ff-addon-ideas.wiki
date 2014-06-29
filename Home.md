@@ -4,6 +4,30 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### Font Identifier
 - Highlight text and option to "identify font face"
 
+#### Screenshot Tool
+* Allow keypress to take shot
+* Allow countdown to take shot (THIS IS IMPORTANT, it allows interaction and then when mouse is hovering or alt+tab menu is showing or something that shows after interaction THEN it will take the shot) (show countdown)
+* Allow click to take shot (like all other add-ons)
+ * Allow full webpage screenshot
+ * Allow full monitor screenshot
+ * Allow setting window take shot of (unlike others they make you resize a square, resizing perfectly on a window is hard)
+* After shot open editor from where they can
+ * Save to disk
+ * Copy to clipboard (so can paste into their email (ie: gmail) or software)
+ * Upload (imgur, photobucket, some other pouplar ones) (default should be anonymous upload) (option for "to account" upload, should be done without having to tap into api, just if logged in with browser it should do the trick)
+ * Print
+ * Share without needing api login, as long as they are logged in on the browser it will work
+  * Twitter, FB, Pintrest, BK etc
+ * Edit
+  * Crop
+  * Select tool (lasso, rectangular, circular, maybe magic wand [sounds hard]) (allow filling, blurring, deleting [delteing makes it transparent] of selection)
+  * Draw arrow (control on weight, allow arrow end/start options, even disabling both so its just a line, end arrow point style)
+  * Text blocks (roate, font, sizing)
+  * Blur tool (brush, and rectangular select, circular select, lasso select)
+  * Regular keyboard shortcuts like ctrl+z for undo should work
+* Search similar images
+ * Bing, Tineye, Google
+
 ### Developer Tools
 #### Scratchpad - Jump to message
  - In error console when I use console.log or console.info or even Cu.reportError it logs it but i need to often see the messages around this logged message. If I filter then I just can see those messages and not around it. So create and addon that like jumps to a message containing a certain text
