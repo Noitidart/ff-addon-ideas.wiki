@@ -17,14 +17,14 @@ Contained here are ideas for Firefox addons that I hope to make.
  * Upload (imgur, photobucket, some other pouplar ones) (default should be anonymous upload) (option for "to account" upload, should be done without having to tap into api, just if logged in with browser it should do the trick)
  * Print
  * Share without needing api login, as long as they are logged in on the browser it will work
-  * Twitter, FB, Pintrest, BK etc
+   * Twitter, FB, Pintrest, BK etc
  * Edit
-  * Crop
-  * Select tool (lasso, rectangular, circular, maybe magic wand [sounds hard]) (allow filling, blurring, deleting [delteing makes it transparent] of selection)
-  * Draw arrow (control on weight, allow arrow end/start options, even disabling both so its just a line, end arrow point style)
-  * Text blocks (roate, font, sizing)
-  * Blur tool (brush, and rectangular select, circular select, lasso select)
-  * Regular keyboard shortcuts like ctrl+z for undo should work
+   * Crop
+    * Select tool (lasso, rectangular, circular, maybe magic wand [sounds hard]) (allow filling, blurring, deleting [delteing makes it transparent] of selection)
+    * Draw arrow (control on weight, allow arrow end/start options, even disabling both so its just a line, end arrow point style)
+    * Text blocks (roate, font, sizing)
+    * Blur tool (brush, and rectangular select, circular select, lasso select)
+    * Regular keyboard shortcuts like ctrl+z for undo should work
 * Search similar images
  * Bing, Tineye, Google
 
