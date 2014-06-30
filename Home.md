@@ -17,7 +17,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Allow click to take shot (like all other add-ons)
  * Allow full webpage screenshot
  * Allow full monitor screenshot
- * Allow setting window take shot of (unlike others they make you resize a square, resizing perfectly on a window is hard)
+ * Allow setting window take shot of (unlike others they make you resize a square, resizing perfectly on a window is hard) (maybe not offer this, see the editor smart window selection tool) (maybe offer both)
 * After shot open editor from where they can
  * Save to disk
  * Copy to clipboard (so can paste into their email (ie: gmail) or software)
@@ -28,6 +28,7 @@ Contained here are ideas for Firefox addons that I hope to make.
  * Edit
    * Crop
     * Select tool (lasso, rectangular, circular, maybe magic wand [sounds hard]) (allow filling, blurring, deleting [delteing makes it transparent] of selection)
+    * Actually instead of window selection before hand. Get all windows visible with js-ctypes and get their coordinates on the monitor. Then offer in the editor smart window selecting.
     * Draw arrow (control on weight, allow arrow end/start options, even disabling both so its just a line, end arrow point style)
     * Text blocks (roate, font, sizing)
     * Blur tool (brush, and rectangular select, circular select, lasso select)
