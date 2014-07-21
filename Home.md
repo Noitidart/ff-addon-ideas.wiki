@@ -1,6 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
 ### Other
+#### Re-Searcher
+* Lots of times I type into the url bar and hit enter to search. This uses the currently selected search engine of the search bar. Many times the right one is not selected. So then I go to search bar and change the engine then re-search the term. 
+ * So - on change of search engine, check if the currently loaded url is of the pattern of the engine changing away from, IF it is, then re-execute the search with the newly selected search url
+
 #### Font Identifier
 - Highlight text and option to "identify font face"
 
