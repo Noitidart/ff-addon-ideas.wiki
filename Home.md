@@ -39,6 +39,8 @@ Contained here are ideas for Firefox addons that I hope to make.
     * Regular keyboard shortcuts like ctrl+z for undo should work
 * Search similar images
  * Bing, Tineye, Google
+* Universal hotkey so works from not just firefox (maybe allow replacing print screen button with this or like ctrl + print screen)
+* Also after drawing and stuff done, ulnike lightshot, if the click "upload" or "copy" or etc why close the whole thing, maybe people want to do multiple actions. so maybe make an option to close right away after upload/copy etc or just keep open (maybe long click to keep open but i dont like this long click idea too much)
 
 ### Developer Tools
 #### Scratchpad - Jump to message
