@@ -12,7 +12,7 @@ Contained here are ideas for Firefox addons that I hope to make.
  >     Add ~ to search for matches in pages you've typed.
  >     Add # to search for matches in page titles.
  >     Add @ to search for matches in web addresses (URLs). 
-* If add `^` then it should list the matches in order of most recent *<<< THIS IS THE IDEA*
+* If add `^` then it should list the matches in order of most recent RATHER THAN the default which is most frequently visited (no point in keeping it freq visit as thats the same as without the `^`) *<<< THIS IS THE IDEA*
 * And if nothing highlighted in awesome bar but item in autocomplete is selected, doing a `ctrl` + `c` should copy it like I copied from history
  * Maybe if nothing selected in awesomebar and just clicked in and clicked again to deselect and if `ctrl` + `c` then copy that (which is the current page) as if i copied it from history sidebar
 
