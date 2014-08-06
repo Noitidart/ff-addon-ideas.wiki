@@ -1,6 +1,21 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
 ### Other
+#### Awesome Bar Refined History "Better Results"
+* https://support.mozilla.org/en-US/kb/awesome-bar-find-your-bookmarks-history-and-tabs?redirectlocale=en-US&redirectslug=search-your-bookmarks-history-and-tabs-awesome-bar#w_changing-results-on-the-fly
+ > If you are looking for a specific type of result, like a bookmark or tag, you can speed up the process of finding it by typing in special characters anywhere in the location bar separated by spaces:
+ 
+ >     Add ^ to search for matches in your browsing history.
+ >     Add * to search for matches in your bookmarks.
+ >     Add + to search for matches in pages you've tagged.
+ >     Add % to search for matches in your currently open tabs.
+ >     Add ~ to search for matches in pages you've typed.
+ >     Add # to search for matches in page titles.
+ >     Add @ to search for matches in web addresses (URLs). 
+* If add `^` then it should list the matches in order of most recent *<<< THIS IS THE IDEA*
+* And if nothing highlighted in awesome bar but item in autocomplete is selected, doing a `ctrl` + `c` should copy it like I copied from history
+ * Maybe if nothing selected in awesomebar and just clicked in and clicked again to deselect and if `ctrl` + `c` then copy that (which is the current page) as if i copied it from history sidebar
+
 #### Re-Searcher
 * Lots of times I type into the url bar and hit enter to search. This uses the currently selected search engine of the search bar. Many times the right one is not selected. So then I go to search bar and change the engine then re-search the term. 
  * So - on change of search engine, check if the currently loaded url is of the pattern of the engine changing away from, IF it is, then re-execute the search with the newly selected search url
