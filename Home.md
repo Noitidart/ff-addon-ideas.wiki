@@ -1,6 +1,11 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
 ### Other
+#### CloudTop
+* For DropBox, OneDrive, GoogleDrive, and other cloud storage services
+* Add along with the download icon, an icon for the file to be opened with default desktop application
+* Use OS.File.watch to watch for changes, and as change seen it should be re-uploaded/synced to cloud storage service
+
 #### Awesome Bar Refined History "Better Results"
 * https://support.mozilla.org/en-US/kb/awesome-bar-find-your-bookmarks-history-and-tabs?redirectlocale=en-US&redirectslug=search-your-bookmarks-history-and-tabs-awesome-bar#w_changing-results-on-the-fly
  > If you are looking for a specific type of result, like a bookmark or tag, you can speed up the process of finding it by typing in special characters anywhere in the location bar separated by spaces:
