@@ -3,7 +3,8 @@ Contained here are ideas for Firefox addons that I hope to make.
 ### Other
 #### CloudTop
 * For DropBox, OneDrive, GoogleDrive, and other cloud storage services
-* Add along with the download icon, an icon for the file to be opened with default desktop application
+* Add along with the download icon, an icon for the file to be opened with default desktop application, or right click menu add option to open wiht desktop application.
+  * when selected it downloads the file to temp location and then prompts by checking the associtated mime type extensions, like when u get teh download popup it says open with menu and has some recommended applications. then opens it with that.
 * Use OS.File.watch to watch for changes, and as change seen it should be re-uploaded/synced to cloud storage service
 
 #### Awesome Bar Refined History "Better Results"
