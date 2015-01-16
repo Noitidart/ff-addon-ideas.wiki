@@ -37,6 +37,8 @@ Contained here are ideas for Firefox addons that I hope to make.
 * google voice alternative, they have this extension from chrome but not for ff
 
 #### Screenshot Tool
+###### For Mac API use this: [GitHub :: venj / Cocoa-blog-code/Screen Grab/Screen Grab/AppDelegate.m
+](https://github.com/venj/Cocoa-blog-code/blob/master/Screen%20Grab/Screen%20Grab/AppDelegate.m#L35)
 * Allow keypress to take shot
 * Allow countdown to take shot (THIS IS IMPORTANT, it allows interaction and then when mouse is hovering or alt+tab menu is showing or something that shows after interaction THEN it will take the shot) (show countdown)
 * Allow click to take shot (like all other add-ons)
