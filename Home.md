@@ -1,6 +1,9 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
 ### Other
+#### New Tab Page Counter
+* Statistics on how many times you open the new tab page and how much time you have it focused
+
 #### CloudTop
 * For DropBox, OneDrive, GoogleDrive, and other cloud storage services
 * Add along with the download icon, an icon for the file to be opened with default desktop application, or right click menu add option to open wiht desktop application.
