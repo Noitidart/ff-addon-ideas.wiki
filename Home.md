@@ -1,6 +1,13 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
 ### Other
+#### Click Recorder
+###### Relies on js-ctypes WinAPI screenshot taker to figure out color at coords
+* Records clicks
+* Wait between methods
+  * Wait for color to change (check color interval pref)
+  * Time
+
 #### New Tab Page Counter
 * Statistics on how many times you open the new tab page and how much time you have it focused
 
