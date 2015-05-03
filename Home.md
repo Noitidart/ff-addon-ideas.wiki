@@ -7,6 +7,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Wait between methods
   * Wait for color to change (check color interval pref)
   * Time
+* Allow pause during recording by pressing a hotkey or something
 
 #### New Tab Page Counter
 * Statistics on how many times you open the new tab page and how much time you have it focused
