@@ -47,36 +47,6 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### Google Voice
 * google voice alternative, they have this extension from chrome but not for ff
 
-#### Screenshot Tool
-###### For Mac API use this: [GitHub :: venj / Cocoa-blog-code/Screen Grab/Screen Grab/AppDelegate.m
-###### Moved and continuing work at NativeShot Wiki as of May 7th, 2015
-](https://github.com/venj/Cocoa-blog-code/blob/master/Screen%20Grab/Screen%20Grab/AppDelegate.m#L35)
-* Allow keypress to take shot
-* Allow countdown to take shot (THIS IS IMPORTANT, it allows interaction and then when mouse is hovering or alt+tab menu is showing or something that shows after interaction THEN it will take the shot) (show countdown)
-* Allow click to take shot (like all other add-ons)
- * Allow full webpage screenshot
- * Allow full monitor screenshot
- * Allow setting window take shot of (unlike others they make you resize a square, resizing perfectly on a window is hard) (maybe not offer this, see the editor smart window selection tool) (maybe offer both)
-* After shot open editor from where they can
- * Save to disk
- * Copy to clipboard (so can paste into their email (ie: gmail) or software)
- * Upload (imgur, photobucket, some other pouplar ones) (default should be anonymous upload) (option for "to account" upload, should be done without having to tap into api, just if logged in with browser it should do the trick)
- * Print
- * Share without needing api login, as long as they are logged in on the browser it will work
-   * Twitter, FB, Pintrest, BK etc
- * Edit
-   * Crop
-    * Select tool (lasso, rectangular, circular, maybe magic wand [sounds hard]) (allow filling, blurring, deleting [delteing makes it transparent] of selection)
-    * Actually instead of window selection before hand. Get all windows visible with js-ctypes and get their coordinates on the monitor. Then offer in the editor smart window selecting.
-    * Draw arrow (control on weight, allow arrow end/start options, even disabling both so its just a line, end arrow point style)
-    * Text blocks (roate, font, sizing)
-    * Blur tool (brush, and rectangular select, circular select, lasso select)
-    * Regular keyboard shortcuts like ctrl+z for undo should work
-* Search similar images
- * Bing, Tineye, Google
-* Universal hotkey so works from not just firefox (maybe allow replacing print screen button with this or like ctrl + print screen)
-* Also after drawing and stuff done, ulnike lightshot, if the click "upload" or "copy" or etc why close the whole thing, maybe people want to do multiple actions. so maybe make an option to close right away after upload/copy etc or just keep open (maybe long click to keep open but i dont like this long click idea too much)
-
 ### Developer Tools
 #### Scratchpad - Jump to message
  - In error console when I use console.log or console.info or even Cu.reportError it logs it but i need to often see the messages around this logged message. If I filter then I just can see those messages and not around it. So create and addon that like jumps to a message containing a certain text
