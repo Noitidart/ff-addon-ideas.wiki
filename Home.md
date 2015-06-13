@@ -68,6 +68,10 @@ Contained here are ideas for Firefox addons that I hope to make.
  - i dont really use the log buttons so much, can hide that, i use filter, should put that at very left, as if on very right it gets cut off as i like to shrink the browser console a lot
 
 ### Accessibility
+#### Cell-to-Desk
+* Stream cellphone texts and voice to dekstop
+* Allow texting
+
 #### Super Drag (My Version) (Call it: FunctionalizedDrag ???)
 * Need a more creative/descriptive name.
 * The panel should work like in MS Office 2007/2010 as you move further away the panel fades out, but closer to it its very visible.
