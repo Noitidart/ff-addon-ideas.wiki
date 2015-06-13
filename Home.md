@@ -69,6 +69,9 @@ Contained here are ideas for Firefox addons that I hope to make.
  - i dont really use the log buttons so much, can hide that, i use filter, should put that at very left, as if on very right it gets cut off as i like to shrink the browser console a lot
 
 ### Accessibility
+#### Australis Menu Item Zoom
+* Enlarge the Australis menu as I get complains things are too small
+
 #### Cell-to-Desk
 * Stream cellphone texts and voice to dekstop
 * Allow texting
