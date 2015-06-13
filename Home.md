@@ -9,6 +9,10 @@ Contained here are ideas for Firefox addons that I hope to make.
   * See Comment 1
 
 ### Other
+#### Audio Recorder
+* From tab
+* From system
+
 #### Click Recorder
 ###### Relies on js-ctypes WinAPI screenshot taker to figure out color at coords
 * Records clicks
