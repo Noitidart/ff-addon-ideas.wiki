@@ -1,4 +1,8 @@
 Contained here are ideas for Firefox addons that I hope to make.
+
+#### Save page sync to device
+* Allow saving website, it will then be available for offline reading, and if synced to device can be read there too offline
+
 ### Theme Based
 #### Convoy
 * An addon to set this up perfectly picture perfect: https://www.reddit.com/r/firefox/comments/34kg8e/rfirefox_monthly_customization_contest_1/cr0xtyd
