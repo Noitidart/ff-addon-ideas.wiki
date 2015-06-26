@@ -1,5 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Tooltip Hints
+* When user clicks into url bar show them the secret keys: https://support.mozilla.org/en-US/kb/awesome-bar-find-your-bookmarks-history-and-tabs?redirectlocale=en-US&redirectslug=search-your-bookmarks-history-and-tabs-awesome-bar#w_switch-to-tab
+* When user clicks in search bar show them the ctrl+arrow key to switch hint: http://www.ghacks.net/2015/06/26/how-to-switch-between-search-engines-in-firefox-easily/#comment-3442658
+* Hints are shown till user checks "dont remind me anymore of this hint"
+
 #### Save page sync to device
 * Allow saving website, it will then be available for offline reading, and if synced to device can be read there too offline
 
