@@ -3,7 +3,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### Im Feeling Lucky/Ducky
 * Before Firefox 4 if you typed in a non url in search bar it would take you to the Google "Im feeling lucky" result, or if too vague it would show listings
 * This addon restores it with this:
-  * DuckDuckGo
+  * DuckDuckGo - https://duck.co/forum/thread/4698/google-s-feeling-lucky
     * `https://duckduckgo.com/?q=!ducky `
   * Google
     * Always go to im feeling lucky result even if search terms are vague: `http://www.google.com/search?btnI=I%27m+Feeling+Lucky&ie=UTF-8&oe=UTF-8&q=`
