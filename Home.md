@@ -1,5 +1,14 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Im Feeling Lucky/Ducky
+* Before Firefox 4 if you typed in a non url in search bar it would take you to the Google "Im feeling lucky" result, or if too vague it would show listings
+* This addon restores it with this:
+  * DuckDuckGo
+    * `https://duckduckgo.com/?q=!ducky `
+  * Google
+    * Always go to im feeling lucky result even if search terms are vague: `http://www.google.com/search?btnI=I%27m+Feeling+Lucky&ie=UTF-8&oe=UTF-8&q=`
+    * If search term is vague then show listings: `http://www.google.com/search?ie=UTF-8&oe=UTF-8&rls=org.mozilla:en-US:official&client=firefox-a&sourceid=navclient&gfns=1&q=`
+
 #### Tooltip Hints
 * When user clicks into url bar show them the secret keys: https://support.mozilla.org/en-US/kb/awesome-bar-find-your-bookmarks-history-and-tabs?redirectlocale=en-US&redirectslug=search-your-bookmarks-history-and-tabs-awesome-bar#w_switch-to-tab
 * When user clicks in search bar show them the ctrl+arrow key to switch hint: http://www.ghacks.net/2015/06/26/how-to-switch-between-search-engines-in-firefox-easily/#comment-3442658
