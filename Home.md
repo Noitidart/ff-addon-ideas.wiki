@@ -5,7 +5,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 * This addon restores it with this:
   * DuckDuckGo - https://duck.co/forum/thread/4698/google-s-feeling-lucky
     * `https://duckduckgo.com/?q=!ducky `
-  * Google
+  * Google - http://www.groovypost.com/howto/howto/firefox-4-im-feeling-lucky-addres-bar/
     * Always go to im feeling lucky result even if search terms are vague: `http://www.google.com/search?btnI=I%27m+Feeling+Lucky&ie=UTF-8&oe=UTF-8&q=`
     * If search term is vague then show listings: `http://www.google.com/search?ie=UTF-8&oe=UTF-8&rls=org.mozilla:en-US:official&client=firefox-a&sourceid=navclient&gfns=1&q=`
 
