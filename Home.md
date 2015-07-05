@@ -1,5 +1,11 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### App Launcher New/Home Page
+* When new tab opened, focus starts in url bar, and no autocomplete results are shown, so show a panel with iframe with docshell swap of about:newtabpage which shows the top sites etc
+* On the empty new tab, lay out all the launchers with icons as about:about does
+* Allow hiding default/system apps (apps are about: pages) and default apps are about: pages that ship with firefox
+* On empty new tab page also bring in the tab strip from about:home 
+
 #### Simple User Agent Spoofer
 * Using CUI view, with select boxes for browser, browser version, os, etc. Use reference: http://mdn.beonex.com/en/Gecko_user_agent_string_reference.html
 
