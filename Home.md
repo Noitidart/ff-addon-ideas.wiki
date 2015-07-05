@@ -1,5 +1,8 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Simple User Agent Spoofer
+* Using CUI view, with select boxes for browser, browser version, os, etc. Use reference: http://mdn.beonex.com/en/Gecko_user_agent_string_reference.html
+
 #### Im Feeling Lucky/Ducky
 * Before Firefox 4 if you typed in a non url in search bar it would take you to the Google "Im feeling lucky" result, or if too vague it would show listings
 * This addon restores it with this:
