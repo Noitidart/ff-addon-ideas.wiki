@@ -6,6 +6,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Allow hiding default/system apps (apps are about: pages) and default apps are about: pages that ship with firefox
 * On empty new tab page also bring in the tab strip from about:home
 * Allow OS pinning, like exe's and documents that on click launch with the dfault application, so allow people to drag drop stuff onto it, and customize the image/icon for it
+* This idea of mine was inspired by: http://www.ghacks.net/2015/04/10/firefox-may-get-a-unified-search-and-address-bar-soon/
 
 #### Simple User Agent Spoofer
 * Using CUI view, with select boxes for browser, browser version, os, etc. Use reference: http://mdn.beonex.com/en/Gecko_user_agent_string_reference.html
