@@ -1,5 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Always on Top
+
+#### CSS Inliner
+* Limited use but there are some use cases, low priority but it would use `nIDOMUtils`
+
 #### App Launcher New/Home Page
 * When new tab opened, focus starts in url bar, and no autocomplete results are shown, so show a panel with iframe with docshell swap of about:newtabpage which shows the top sites etc
 * On the empty new tab, lay out all the launchers with icons as about:about does
