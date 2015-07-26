@@ -7,6 +7,7 @@ Contained here are ideas for Firefox addons that I hope to make.
   ![](http://i.imgur.com/7H0iz0I.png)
 * If check app line, then all of its windows are made top, and all future opened windows are made top
 * Next to app name show the PID in case they have multi-instnaces of the same app running
+* If panel is open anytime user starts typing focus goes to the filter/search input (use nice fading and moving transitions when showing filtered results)
 
 #### CSS Inliner
 * Limited use but there are some use cases, low priority but it would use `nIDOMUtils`
