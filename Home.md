@@ -1,6 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
-#### Always on Top
+#### Topick
+* Always on top addon cross platform and for all windows running
+* Use CUI mockup:
+
+  ![](http://i.imgur.com/7H0iz0I.png)
 
 #### CSS Inliner
 * Limited use but there are some use cases, low priority but it would use `nIDOMUtils`
