@@ -9,6 +9,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Next to app name show the PID in case they have multi-instnaces of the same app running
 * If panel is open anytime user starts typing focus goes to the filter/search input (use nice fading and moving transitions when showing filtered results)
 * When open app drop down to show windows, have two groups, at the top should be all the checked ones, alpha sorted, then below these should be all the non-checked ones alpha sorted (dont resort dynamically as user checks stuff, as they probably expect to see things in same spot, only resort on drop down open)
+* Global OS hotkey to toggle current window always on top
 
 #### CSS Inliner
 * Limited use but there are some use cases, low priority but it would use `nIDOMUtils`
