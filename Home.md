@@ -5,6 +5,8 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Use CUI mockup:
 
   ![](http://i.imgur.com/7H0iz0I.png)
+* If check app line, then all of its windows are made top, and all future opened windows are made top
+* Next to app name show the PID in case they have multi-instnaces of the same app running
 
 #### CSS Inliner
 * Limited use but there are some use cases, low priority but it would use `nIDOMUtils`
