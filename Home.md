@@ -1,5 +1,8 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Clipboard
+* A Micorsoft Office like clipboard which keeps history of all your copies (to a limit) and is in a floating always on top window so user can click it to re-paste stuff from their history
+
 #### Topick
 * Always on top addon cross platform and for all windows running
 * Use CUI mockup:
