@@ -32,7 +32,8 @@ Contained here are ideas for Firefox addons that I hope to make.
 * Before Firefox 4 if you typed in a non url in search bar it would take you to the Google "Im feeling lucky" result, or if too vague it would show listings
 * This addon restores it with this:
   * DuckDuckGo - https://duck.co/forum/thread/4698/google-s-feeling-lucky
-    * `https://duckduckgo.com/?q=!ducky `
+    * Type `\` before search term and it will open first result
+    * Can also do bang searches but thats not necessarily first result `https://duckduckgo.com/?q=!ducky `
   * Google - http://www.groovypost.com/howto/howto/firefox-4-im-feeling-lucky-addres-bar/
     * Always go to im feeling lucky result even if search terms are vague: `http://www.google.com/search?btnI=I%27m+Feeling+Lucky&ie=UTF-8&oe=UTF-8&q=`
     * If search term is vague then show listings: `http://www.google.com/search?ie=UTF-8&oe=UTF-8&rls=org.mozilla:en-US:official&client=firefox-a&sourceid=navclient&gfns=1&q=`
