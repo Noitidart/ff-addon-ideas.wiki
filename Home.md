@@ -16,9 +16,11 @@ Contained here are ideas for Firefox addons that I hope to make.
 
 #### WebShot
 * Based on NativeShot editor and this awesome addon here: [AMO :: Screenshoter](https://addons.mozilla.org/en-US/firefox/addon/screenshoter-fixed/)
-  * Screenshoter has everything, png, jpeg quality, but
-    * But it saves instantly has no editor
-    * And when doing selection, when move mouse to edge it doesnt scroll the page
+  * Screenshoter has everything, png, jpeg quality
+    * Con: it saves instantly has no editor
+    * Con: when doing selection, when move mouse to edge it doesnt scroll the page
+    * Pro: Firefox only
+    * Con: Original author is MIA so possibly no feature support? Not sure, maybe the fixer author supports
 * My plan is, like NativeShot, it makes the subject the canvas, so we make the whole website the canvas
   * With options for "Select Complete Page", "Select Visible Portion", "Make Selection"
 
