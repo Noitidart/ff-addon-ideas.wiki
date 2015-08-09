@@ -14,6 +14,14 @@ Contained here are ideas for Firefox addons that I hope to make.
 * When open app drop down to show windows, have two groups, at the top should be all the checked ones, alpha sorted, then below these should be all the non-checked ones alpha sorted (dont resort dynamically as user checks stuff, as they probably expect to see things in same spot, only resort on drop down open)
 * Global OS hotkey to toggle current window always on top
 
+#### WebShot
+* Based on NativeShot editor and this awesome addon here: [AMO :: Screenshoter](https://addons.mozilla.org/en-US/firefox/addon/screenshoter-fixed/)
+  * Screenshoter has everything, png, jpeg quality, but
+    * But it saves instantly has no editor
+    * And when doing selection, when move mouse to edge it doesnt scroll the page
+* My plan is, like NativeShot, it makes the subject the canvas, so we make the whole website the canvas
+  * With options for "Select Complete Page", "Select Visible Portion", "Make Selection"
+
 #### CSS Inliner
 * Limited use but there are some use cases, low priority but it would use `nIDOMUtils`
 
