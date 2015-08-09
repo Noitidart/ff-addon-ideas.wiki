@@ -21,6 +21,7 @@ Contained here are ideas for Firefox addons that I hope to make.
     * Con: when doing selection, when move mouse to edge it doesnt scroll the page
     * Pro: Firefox only
     * Con: Original author is MIA so possibly no feature support? Not sure, maybe the fixer author supports
+    * Con: No upload or print functionality, just copy/save quick/save browse
 * My plan is, like NativeShot, it makes the subject the canvas, so we make the whole website the canvas
   * With options for "Select Complete Page", "Select Visible Portion", "Make Selection"
 * Definitely needs NativeShot's "Select Window" feature but for "Select Element", that's the whole reason I needed to get Screenshoter addon, because I needed to get a selection that was complete webpage, but just the long block element, which I cropped out in photoshop
