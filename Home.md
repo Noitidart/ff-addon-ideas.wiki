@@ -1,5 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Youtube add to play list, delted video helper
+* When add to play list, record the hash and title, and in future if user comes across it (either by visiting that page, or inthe playlists page where the vid is listed and shown as deleted, see screenshot below), it should tell them the title. Youtube doesnt even show the title after the video was deleted or made private, or lost for any other reason. This way we can help the user find another replacement video.
+
+![screenshot of shown deleted/privated vid](http://i.imgur.com/M6gBqAG.png)
+
 #### Clipboard
 * A Micorsoft Office like clipboard which keeps history of all your copies (to a limit) and is in a floating always on top window so user can click it to re-paste stuff from their history
 
