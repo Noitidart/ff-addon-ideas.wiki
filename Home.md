@@ -1,5 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### OS Icon Maker
+* HTML5 App
+* Take single or tell user sizes needed for iconset, and make ico for Windows, icns for OSX, and PNG iconset for Linux.
+  * For linux it will have to be installed to the `/share/` folder, so a name is returned to user. for ico or icns, a file is returned.
+
 #### Youtube add to play list, delted video helper
 * When add to play list, record the hash and title, and in future if user comes across it (either by visiting that page, or inthe playlists page where the vid is listed and shown as deleted, see screenshot below), it should tell them the title. Youtube doesnt even show the title after the video was deleted or made private, or lost for any other reason. This way we can help the user find another replacement video.
 
