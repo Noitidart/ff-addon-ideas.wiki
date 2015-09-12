@@ -5,7 +5,9 @@ Contained here are ideas for Firefox addons that I hope to make.
   * Windows
     * COM DirectShow - http://stackoverflow.com/questions/1129342/how-do-i-encode-video-in-visual-c
   * OSX
-    * dont know yet
+    * CoreFoundation - http://stackoverflow.com/questions/29351740/issue-capturing-screen-with-fewer-frames-in-osx-using-avfoundation-framework https://developer.apple.com/av-foundation/
+       * AV Foundation Reference (OS X) - https://developer.apple.com/library/mac/navigation/index.html?filter=avfoundation#section=Resource%20Types&topic=Reference
+       * AV Foundation Reference (iOS) - https://developer.apple.com/library/ios/navigation/index.html?filter=avfoundation#section=Resource%20Types&topic=Reference
   * Linux
     * dont know yet
 
