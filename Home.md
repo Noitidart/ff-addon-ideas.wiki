@@ -11,6 +11,7 @@ Contained here are ideas for Firefox addons that I hope to make.
   * Linux
        * Maybe example of this: https://developer.apple.com/library/mac/samplecode/From_A_View_to_A_Movie/Introduction/Intro.html#//apple_ref/doc/uid/DTS40009025 from http://stackoverflow.com/questions/743107/cocoa-screen-capturing
     * dont know yet
+* Upload to Youtube option
 
 #### Hotkey GUI
 * A nice html5 app that shows keyboard layout, and the currently hotkeys bound to it, so people can quickly see what hotkeys there are, and also disable them if they want. Idea inspired by this addon: https://addons.mozilla.org/en-US/firefox/addon/disable-f12-shortcut/?src=cb-dl-hotness (this addon is specificaly for f12 key which has limited use)
