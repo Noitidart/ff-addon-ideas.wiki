@@ -3,6 +3,7 @@ Contained here are ideas for Firefox addons that I hope to make.
 #### New line char splitter on paste of url to urlbar
 * When paste & go text that is urls seperated by new line characters in URL Bar, if each one is a url, then it loads the first url in current tab, and the next ones in consequent new tabs
 * For paste, just open new tabs with them pasted, dont go by automatically
+* Also allow copying multi links from selection, use code from this 2010 addon: https://addons.mozilla.org/en-US/firefox/files/browse/77730/file/chrome/copylinks.jar/content/copylinks/copylinksOverlay.js#top
 
 #### OS Icon Maker
 * HTML5 App
