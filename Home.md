@@ -1,5 +1,8 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Hotkey GUI
+* A nice html5 app that shows keyboard layout, and the currently hotkeys bound to it, so people can quickly see what hotkeys there are, and also disable them if they want. Idea inspired by this addon: https://addons.mozilla.org/en-US/firefox/addon/disable-f12-shortcut/?src=cb-dl-hotness (this addon is specificaly for f12 key which has limited use)
+
 #### New line char splitter on paste of url to urlbar
 * When paste & go text that is urls seperated by new line characters in URL Bar, if each one is a url, then it loads the first url in current tab, and the next ones in consequent new tabs
 * For paste, just open new tabs with them pasted, dont go by automatically
