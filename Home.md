@@ -9,6 +9,7 @@ Contained here are ideas for Firefox addons that I hope to make.
        * AV Foundation Reference (OS X) - https://developer.apple.com/library/mac/navigation/index.html?filter=avfoundation#section=Resource%20Types&topic=Reference
        * AV Foundation Reference (iOS) - https://developer.apple.com/library/ios/navigation/index.html?filter=avfoundation#section=Resource%20Types&topic=Reference
   * Linux
+       * Maybe example of this: https://developer.apple.com/library/mac/samplecode/From_A_View_to_A_Movie/Introduction/Intro.html#//apple_ref/doc/uid/DTS40009025
     * dont know yet
 
 #### Hotkey GUI
