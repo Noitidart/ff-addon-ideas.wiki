@@ -1,5 +1,14 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Screencast addon
+* Instead of using NativeShot screenshot API I think i should use other native APIs
+  * Windows
+    * COM DirectShow - http://stackoverflow.com/questions/1129342/how-do-i-encode-video-in-visual-c
+  * OSX
+    * dont know yet
+  * Linux
+    * dont know yet
+
 #### Hotkey GUI
 * A nice html5 app that shows keyboard layout, and the currently hotkeys bound to it, so people can quickly see what hotkeys there are, and also disable them if they want. Idea inspired by this addon: https://addons.mozilla.org/en-US/firefox/addon/disable-f12-shortcut/?src=cb-dl-hotness (this addon is specificaly for f12 key which has limited use)
 
