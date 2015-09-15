@@ -1,5 +1,8 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Paste & Go in New Tab
+*Context menu in tab strip should have a context menu item "paste & go in new tab". As this is an extremely common feature. I copy a url and more often then "paste & go" in the url bar for the current tab, i open a new tab first then do "paste & go". should recommend to moz to make this a built in feature.
+
 #### Screencast addon
 * Instead of using NativeShot screenshot API I think i should use other native APIs
   * Windows
