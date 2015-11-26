@@ -42,6 +42,7 @@ If "paste to this tab and go" should probably focus it.
 * A Micorsoft Office like clipboard which keeps history of all your copies (to a limit) and is in a floating always on top window so user can click it to re-paste stuff from their history
 
 #### Topick
+* Global hotkey - on press, it will toggle the always on top of the currently focused window (windows and linux ok, i need to find a way on osx, right osx can only toggle top most on the the process running the script)
 * Always on top addon cross platform and for all windows running
 * Use CUI mockup:
 
