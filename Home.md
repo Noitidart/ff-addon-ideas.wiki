@@ -1,5 +1,8 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Spoiler Remover
+* https://www.reddit.com/r/FirefoxAddons/comments/44d3ro/looking_for_an_addon_that_removes_spoilers_from/
+
 #### Paste & Go in New Tab
 *Context menu in tab strip should have a context menu item "paste & go in new tab". As this is an extremely common feature. I copy a url and more often then "paste & go" in the url bar for the current tab, i open a new tab first then do "paste & go". should recommend to moz to make this a built in feature.
 If "paste to this tab and go" should probably focus it.
