@@ -1,5 +1,10 @@
 Contained here are ideas for Firefox addons that I hope to make.
 
+#### Clipboard Manager
+* Get inspired by these apps
+  * For mac - https://www.producthunt.com/tech/paste-2
+  * ClipCube for Windows
+
 #### Spoiler Remover
 * https://www.reddit.com/r/FirefoxAddons/comments/44d3ro/looking_for_an_addon_that_removes_spoilers_from/
 
